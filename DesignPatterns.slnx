@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Folder Name="/01ChainOfResponsibility/">
+    <Project Path="01ChainOfResponsibility/DesignPatterns.01ChainOfResponsibility/DesignPatterns.01ChainOfResponsibility.csproj" />
+  </Folder>
+</Solution>
